@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use LiteBOS in academic work, please cite the project and its version."
+title: "LiteBOS: Lightweight Background-Oriented Schlieren Visualization"
+authors:
+  - family-names: Luo
+    given-names: Jinbo
+version: 20.1
+date-released: 2026-12-12
